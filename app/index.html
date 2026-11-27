@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Finder — checked deals, honest verdicts</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <p class="kicker">Black Friday · Cyber Monday 2026</p>
+  <h1>Black Friday Deal Finder</h1>
+  <p class="tagline">Real deals, checked one by one on Friday Nov 27, 2026 — each with its store,
+  both prices, the discount they make, and an honest verdict on whether it is really a deal.</p>
+</header>
+
+<section class="controls" aria-label="Search and filters">
+  <label class="search-box">
+    <span>Search</span>
+    <input id="search" type="search" placeholder="Try &quot;OLED&quot;, &quot;AirPods&quot;, &quot;SSD&quot;…" autocomplete="off">
+  </label>
+  <label>
+    <span>Category</span>
+    <select id="category"><option value="all">All categories</option></select>
+  </label>
+  <label>
+    <span>Store</span>
+    <select id="store"><option value="all">All stores</option></select>
+  </label>
+  <label>
+    <span>Discount</span>
+    <select id="discount">
+      <option value="0">Any discount</option>
+      <option value="25">25% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+  </label>
+  <label>
+    <span>Sort by</span>
+    <select id="sort">
+      <option value="discount">Biggest discount</option>
+      <option value="price">Lowest price</option>
+      <option value="verdict">Best verdict</option>
+    </select>
+  </label>
+  <button id="reset" type="button">Reset</button>
+</section>
+
+<p class="legend">
+  <span class="verdict verdict-low"><span class="dot"></span>Historic low</span>
+  <span class="verdict verdict-strong"><span class="dot"></span>Strong deal</span>
+  <span class="verdict verdict-good"><span class="dot"></span>Good deal</span>
+  <span class="verdict verdict-ordinary"><span class="dot"></span>Ordinary sale</span>
+  <span id="count" class="count"></span>
+</p>
+
+<main id="grid" class="grid"></main>
+<p id="empty" class="empty" hidden>No deals match that search and filter mix yet — try widening the discount or clearing the search.</p>
+
+<footer class="site-foot">
+  <h2>How these deals were checked</h2>
+  <p>Every deal on this page was read on the evening of Friday, November 27, 2026 in the source named on its
+  card — a deals roundup or report that names the store and shows both the sale price and the usual price.
+  The discount on each card is computed from those two prices, so it always adds up. The verdict light is the
+  finder&rsquo;s honest call: a historic low, a strong price, a good saving, or a routine sale wearing a big
+  percentage. Black Friday prices move by the hour, so follow the store link and confirm the live price before
+  you pay. Store links open that store&rsquo;s own pages for the product.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
